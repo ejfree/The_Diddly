@@ -1,6 +1,6 @@
 ---
 title: Uncle Alben — Spells
-updated: 2026-10-28
+updated: 2026-12-02
 tags: ["solo", "uncle-alben", "pf2e", "spells"]
 ---
 
@@ -8,7 +8,7 @@ tags: ["solo", "uncle-alben", "pf2e", "spells"]
 
 https://foundryvtt.com/packages/spell-book
 
-> **Source:** reconciled against `assets/foundryvttjson/fvtt-Actor-uncle-alben-9MuIf1CmSuTUk4QX-3.json` (current export, **level 13**). **Spellcasting changed substantially from the level-12 export:** new 7th-rank slots, a third 6th-rank slot, a re-prepared combat list, and a different known-spell list. See the notes below.
+> **Source:** reconciled against `assets/foundryvttjson/fvtt-Actor-uncle-alben-9MuIf1CmSuTUk4QX-4.json` (current export, **level 16**). **Spellcasting changed at 16th:** the Divine Font is now rank 8, Bless left the sheet (Eternal Blessing), Alarm and Silence were added. *Earlier, at 15th:* a new **8th rank** opens, the 7th rank gains a slot, **Breath of Life** is back on the sheet, and the known list gained **Divine Armageddon** and **Antimagic Field** while losing **Spiritual Transport**. See the notes below.
 
 ---
 
@@ -17,35 +17,37 @@ https://foundryvtt.com/packages/spell-book
 **Tradition:** Divine
 **Key Ability:** Wisdom
 **Proficiency:** Expert (spell attack and spell DC), via Fourth Doctrine
-**Spell DC:** 31 (10 + Wis +4 + expert bonus +17)
-**Spell Attack:** +21 (Wis +4 + expert bonus +17)
-**Focus Points:** 1 / 2 *(a point is spent in the export)*
+**Spell DC:** 34 (10 + Wis +4 + expert bonus +20)
+**Spell Attack:** +24 (Wis +4 + expert bonus +20)
+**Focus Points:** 2 / 2 *(full in the export)*
 
-**New at 13th:** the **7th rank** opens with **2 slots**, and the 6th rank gains a slot. The slot spread is now 5 cantrips and 3/3/3/3/3/**3**/**2** across ranks 1–7, plus 5 Divine Font slots. The next new spell rank (8th) arrives at 15th level.
+**New at 15th:** the **8th rank** opens with **2 slots**, and the 7th rank gains a slot (2 → 3). The slot spread is now 5 cantrips and 3/3/3/3/3/3/**3**/**2** across ranks 1–8, plus 5 Divine Font slots. The next new spell rank (9th) arrives at 17th level. Spell DC and attack are still **expert**: Fifth Doctrine raised Fortitude, not casting.
 
-> **⚙ ABP does nothing for his casting.** This campaign uses **Automatic Bonus Progression**, which grants item bonuses to attack rolls, weapon damage dice, AC, saves, Perception, and skills — but **nothing at all to spell DC or spell attack**. The DC 31 and +21 above are pure proficiency, and no item bonus will ever be added to them. Practically: his **weapon** side scales with both level and ABP while his **spell** side scales with level only, so as he climbs, Channel Smite / Restorative Strike / Gladiator's Roar (which keys off the higher of class or spell DC) drift toward being the better use of a turn than a save-or-suck spell. Worth keeping in mind when building future loadouts.
+> **⚙ ABP does nothing for his casting.** This campaign uses **Automatic Bonus Progression**, which grants item bonuses to attack rolls, weapon damage dice, AC, saves, Perception, and skills — but **nothing at all to spell DC or spell attack**. The DC 34 and +24 above are pure proficiency, and no item bonus will ever be added to them. Practically: his **weapon** side scales with both level and ABP while his **spell** side scales with level only, so as he climbs, Channel Smite / Restorative Strike / Big Debut (which keys off the higher of class or spell DC) drift toward being the better use of a turn than a save-or-suck spell. Worth keeping in mind when building future loadouts.
 
 ---
 
 ## Prepared Combat Loadout
 
-This is his standing daily prepared list on a stated combat day. **This table matches the level-13 export slot-for-slot.** Spells prepared above their base rank are heightened; the base rank is in brackets.
+This is his standing daily prepared list on a stated combat day. **This table matches the level-16 export slot-for-slot.** Spells prepared above their base rank are heightened; the base rank is in brackets.
 
 | Rank | Slots | Prepared |
 |------|-------|----------|
 | Cantrip | 5 | Guidance, Light, Message, Prestidigitation, Stabilize |
-| 1st | 3 | Bless, Command, **Harm** |
+| 1st | 3 | Command, **Harm**, Alarm |
 | 2nd | 3 | Dancing Shield, Dispel Magic, **Harm** |
 | 3rd | 3 | Ghost Rush, Whirling Scarves, **Harm** |
 | 4th | 3 | Far Reach *(3rd)*, Dancing Shield *(2nd)*, **Harm** |
-| 5th | 3 | Wall of Flesh, Flame Strike, **Harm** |
+| 5th | 3 | Wall of Flesh, Flame Strike, **Breath of Life** |
 | 6th | 3 | Awaken Entropy, Dispelling Globe *(4th)*, **Harm** |
-| 7th | 2 | Regenerate, Spiritual Transport *(5th)* |
+| 7th | 3 | Regenerate, Dominate *(6th)*, **Harm** |
+| 8th | 2 | **Divine Armageddon**, **Harm** |
 
-> **GM Note — this loadout was re-prepared at 13th.** It's a different list from the level-12 one. Dropped from the prepared list: **Heroism, Roaring Applause, Marvelous Mount, Unfettered Movement, Fly, Blade Barrier, Dragon Form** and the second **Dispel Magic**. **Harm is now prepared in every rank from 1st to 6th**, six per day, which is the biggest shift: it feeds **Channel Smite**, **Cast Down**, and **Restorative Strike** at every rank, and all of his standard-slot healing still lives in the Divine Font. **Dispel Magic** is down to one prepared copy (2nd rank), with **Dispelling Globe** covering the rest. **Spiritual Transport** is prepared at 7th rank, and he also carries it as a scroll (kept in the Retrieval Belt, see [inventory.md](inventory.md)). With **Fly** and **Unfettered Movement** unprepared, his escape plan leans on scrolls (see [escapeplan.md](plans/escapeplan.md)).
+> **GM Note — what changed in the prepared list at 16th.** Only the 1st rank moved: **Bless** came out and **Alarm** went in. Bless is no longer needed because **Eternal Blessing** (16th-level class feat) keeps an 8th-rank Bless on him permanently (see [character.md](character.md)). Everything from 2nd to 8th rank is identical to the level-15 list. *(At 15th: Breath of Life replaced a 5th-rank Harm, Dominate replaced Spiritual Transport at 7th, and Divine Armageddon opened the 8th rank.)* The **Scroll of Spiritual Transport** is still in the Retrieval Belt.
 
 ### Spell Notes
-- **Bless** — aura, concentrate, manipulate, mental
+- **Alarm** — concentrate, manipulate (a 1st-rank ward; two **Scrolls of Silence (Rank 4)** and the known *Silence* spell cover the audio side)
+- **Bless** *(not prepared at 16th; kept running by Eternal Blessing)* — aura, concentrate, manipulate, mental
 - **Command** — auditory, concentrate, linguistic, manipulate, mental
 - **Dancing Shield** — concentrate, manipulate
 - **Dispel Magic** — concentrate, manipulate (prepared in both the 2nd- and 4th-rank slots this loadout)
@@ -56,7 +58,9 @@ This is his standing daily prepared list on a stated combat day. **This table ma
 - **Wall of Flesh** — concentrate, manipulate
 - **Awaken Entropy** — concentrate, manipulate
 - **Regenerate** — healing, manipulate, vitality
-- **Spiritual Transport** — concentrate, manipulate
+- **Breath of Life** — healing, manipulate, vitality (a reaction: revive a creature at 0 HP)
+- **Dominate** — concentrate, emotion, incapacitation, manipulate, mental (prepared at the 7th rank, heightened from 6th)
+- **Divine Armageddon** (8th rank, new) — concentrate, manipulate, sanctified, spirit, vitality, void; 120 ft, **60-foot burst**, basic Fortitude save vs. his **DC 34**. The base damage is **10d6 void plus 10d6 spirit** (or vitality plus spirit against creatures healed by void), **+1d6 of each per heightened rank above 8th**. His new nuke, and the first spell he has that outdamages **Flame Strike** by a wide margin.
 - **Whirling Scarves** — concentrate, force, manipulate
 - **Flame Strike** — concentrate, fire, manipulate
 
@@ -64,7 +68,7 @@ This is his standing daily prepared list on a stated combat day. **This table ma
 
 ## Prepared Social Loadout
 
-This is his standing daily prepared list on a downtime/non-combat day. **It has not been revisited for 13th level:** the new third 6th-rank slot and both 7th-rank slots are marked open. *Ethereal Jaunt*, *Regenerate*, and *Spiritual Transport* are the 7th-rank candidates already on the sheet.
+This is his standing daily prepared list on a downtime/non-combat day. **It has not been revisited for 15th level:** the new 8th-rank slots and the third 7th-rank slot are open, on top of the open 6th and 7th slots from 13th. *Ethereal Jaunt*, *Regenerate* and *Dominate* are the 7th-rank candidates on the sheet; *Divine Armageddon* and *Antimagic Field* are the 8th-rank ones.
 
 | Rank | Slots | Prepared |
 |------|-------|----------|
@@ -75,7 +79,8 @@ This is his standing daily prepared list on a downtime/non-combat day. **It has 
 | 4th | 3 | Unfettered Movement, Fly, Read Omens |
 | 5th | 3 | Marvelous Mount, Heal, Sending |
 | 6th | 3 | Dominate, Truesight, *(open)* |
-| 7th | 2 | *(open)*, *(open)* |
+| 7th | 3 | *(open)*, *(open)*, *(open)* |
+| 8th | 2 | *(open)*, *(open)* |
 
 ### Spell Notes
 - **Guidance** — cantrip, concentrate, divination, fortune
@@ -106,9 +111,9 @@ This is his standing daily prepared list on a downtime/non-combat day. **It has 
 
 ## Divine Font — Healing Font (additional slots)
 
-5 additional rank-6 slots per day, usable only to prepare **Heal**. All five are filled with **Heal** in this loadout — this is where **all** of his battlefield healing capacity lives, since the standard slots above prepare none.
+5 additional rank-8 slots per day, usable only to prepare **Heal**. All five are filled with **Heal** in this loadout — this is where **all** of his battlefield healing capacity lives, since the standard slots above prepare none.
 
-> **GM Note — the Font didn't move up to rank 7.** A Healing Font's extra slots are normally the highest rank the cleric can cast, which became 7th at this level. The export still lists **five rank-6 slots**. Either the Foundry entry wasn't updated, or the table is keeping the old rank. Confirm with the player.
+> **GM Note — the Font moved up to rank 8 at 16th.** The export now lists **five rank-8 slots**, all *Heal*. This closes the open question from the level-13 and level-15 sheets, where the Font sat at rank 6 while his highest rank climbed. All of his battlefield healing is now rank-8 *Heal*.
 
 ---
 
@@ -118,7 +123,7 @@ This is his standing daily prepared list on a downtime/non-combat day. **It has 
 
 | Spell | Rank | Traits | Notes |
 |-------|------|--------|-------|
-| **Athletic Rush** | 1 | cleric, focus, manipulate | Might domain. Speed bonus plus a free Athletics action — pairs with **Titan Wrestler** and his Athletics +21. |
+| **Athletic Rush** | 1 | cleric, focus, manipulate | Might domain. Speed bonus plus a free Athletics action — pairs with his Athletics **+24**. |
 | **Enduring Might** | 4 | cleric, focus, manipulate | Might domain. Damage-reduction reaction scaling off Strength. |
 
 > **GM Note — orphaned domain spells.** Both of these are **Might domain** focus spells, and both are still on the sheet in the export's `Divine Focus Spells` entry. But the feats that would grant them — **Domain Initiate (Might)** and **Advanced Domain** — were replaced in an earlier export by **Warpriest's Armor** and **Cast Down** respectively (see [character.md](character.md)). Nothing on the current sheet grants domain access, yet the 2-point focus pool and both spells persist. Either the swap was meant to keep domain access (in which case a feat slot is over-spent) or these two entries are leftovers that should be deleted along with the focus pool. Resolve before Alben spends a focus point in play.
@@ -132,18 +137,23 @@ Every spell actually present on the Foundry sheet. A prepared divine caster can 
 | Rank | Spells |
 |------|--------|
 | Cantrip | Guidance, Light, Message, Prestidigitation, Stabilize |
-| 1st | Bless, Command, Harm, Heal *(five copies on the sheet, for the five Font slots)* |
-| 2nd | Dancing Shield, Dispel Magic |
+| 1st | Alarm, Command, Harm, Heal *(five copies on the sheet, for the five Font slots)* |
+| 2nd | Dancing Shield, Dispel Magic, Silence |
 | 3rd | Far Reach, Ghost Rush, Whirling Scarves |
 | 4th | Dispelling Globe, Fly, Unfettered Movement |
-| 5th | Flame Strike, Spiritual Transport, Wall of Flesh |
+| 5th | Breath of Life, Flame Strike, Wall of Flesh |
 | 6th | Awaken Entropy, Dominate, Truesight |
 | 7th | Ethereal Jaunt, Regenerate |
+| 8th | Antimagic Field, Divine Armageddon |
 | Focus | Athletic Rush (1st), Enduring Might (4th) |
 
-> **GM Note — known list changes at 13th.** **Added:** Awaken Entropy, Dispelling Globe, Dominate, Ethereal Jaunt, Far Reach, Ghost Rush, Regenerate, Spiritual Transport, Truesight, Wall of Flesh. **Removed from the sheet:** Heroism, Roaring Applause, Marvelous Mount, Breath of Life, Blade Barrier, Dragon Form, and one of the six *Heal* copies. **Breath of Life** is no longer on the sheet at all, so [purchase.md](purchase.md) Step 0 (prepare Breath of Life) needs the spell re-added first.
+> **GM Note — known list changes at 16th.** **Added:** Alarm (1st), Silence (2nd). **Removed:** Bless (1st), made redundant by Eternal Blessing. Silence is known but not prepared. *(At 15th: added Antimagic Field, Breath of Life, Divine Armageddon; removed Spiritual Transport.)*
+>
+> **Earlier, at 15th:** Added Antimagic Field (8th), Breath of Life (5th), Divine Armageddon (8th); removed Spiritual Transport. Antimagic Field is known but not prepared.
+>
+> **Earlier changes at 13th, kept for the record.** Added: Awaken Entropy, Dispelling Globe, Dominate, Ethereal Jaunt, Far Reach, Ghost Rush, Regenerate, Spiritual Transport, Truesight, Wall of Flesh. Removed: Heroism, Roaring Applause, Marvelous Mount, Breath of Life, Blade Barrier, Dragon Form, and one of the six *Heal* copies.
 
-> **GM Note — the Social Loadout runs ahead of the sheet.** **Far Reach, Dominate, and Truesight** are now on the sheet. The Prepared Social Loadout above still lists **Augury, Restoration, Locate, Show the Way, Ring of Truth, Read Omens, Sending, Mending** and **Ventriloquism/Truespeech**, which don't appear in the export. Some are covered by scrolls he already carries (Locate, Show the Way, Ring of Truth, Restoration, Mending — see [inventory.md](inventory.md)), but as *prepared* spells they aren't set up in Foundry. Treat the Social Loadout as the intended downtime list and add the missing entries to the sheet before a session that leans on it. **Breath of Life**, which the level-12 sheet carried unprepared, is now gone from the sheet entirely (see the note above).
+> **GM Note — the Social Loadout runs ahead of the sheet.** **Far Reach, Dominate, and Truesight** are now on the sheet. The Prepared Social Loadout above still lists **Augury, Restoration, Locate, Show the Way, Ring of Truth, Read Omens, Sending, Mending** and **Ventriloquism/Truespeech**, which don't appear in the export. Some are covered by scrolls he already carries (Locate, Show the Way, Ring of Truth, Restoration, Mending — see [inventory.md](inventory.md)), but as *prepared* spells they aren't set up in Foundry. Treat the Social Loadout as the intended downtime list and add the missing entries to the sheet before a session that leans on it. **Breath of Life** is back on the sheet at 15th (see the note above).
 
 ---
 
@@ -170,6 +180,6 @@ Cayden Cailean is one of the Ascended — mortals who reached godhood after conq
 
 - [character.md](character.md) — Full mechanical character sheet
 - [inventory.md](inventory.md) — Weapons, armor, and full inventory/currency
-- [escapeplan.md](plans/escapeplan.md) — Staged escape procedure using Fly, Unfettered Movement, and the Spiritual Transport / Rewinding Step scrolls
+- [escapeplan.md](plans/escapeplan.md) — Staged escape procedure using Fly, Unfettered Movement, and the Spiritual Transport / Rewinding Step scrolls (the *spell* Spiritual Transport left the sheet at 15th)
 - [concept.md](concept.md) — Character concept and voice
 - [background.md](background.md) — Narrative background

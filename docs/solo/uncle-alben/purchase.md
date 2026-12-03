@@ -1,10 +1,12 @@
 ---
 title: Uncle Alben — Purchase List
-updated: 2026-10-28
+updated: 2026-12-02
 tags: ["solo", "uncle-alben", "pf2e", "inventory", "purchase-list"]
 ---
 
 # Uncle Alben — Purchase List
+
+> **GM Note — largely overtaken by the level-15 export.** Gold was **63 gp** at 15th and is back to **3,257 gp** at 16th (it was 3,706 at 13th), so a new plan is fundable; the one below is still the level-13 plan. What he actually bought instead: a **Spiral Rapier** (the rapier problem, see [character.md](character.md)), a **Force Shield**, a **Charm of Fire Resistance (Major)** (4,400 gp) and an **Elixir of Life (Greater)**. **Breath of Life** is back on the sheet and prepared (Step 0 is done). The **Scroll of Banishment** is gone. The list below is kept as a record of the plan, not a current to-do; build a new one when the budget recovers. The level cap for item purchases is now **level 17** under the two-above rule.
 
 wand of bless x2, wand lock x2, 
 

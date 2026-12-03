@@ -10,9 +10,16 @@ Bilding TI
 Goka Sponsors
 
 Malachai Dow - Business Leader & Teachr of mystic arts - she
+
 Lord Aldenar unmar - Alchemy Mogul & Potion maker - he
-Lady Xhai Zhia - Fine Arts patron & collectot - her
+3) 7k gold, greater corossive, 6th level blink, 4 potions of resistance. Lowers price of alchemical items
+
+****Lady Xhai Zhia - Fine Arts patron & collectot - her
+2)  9000 gp, greater flaming rune, necklace of fireballs type VI, greater bravos brew, major elixir of life, unlimited costumes, moonstone crystal ball, 4 potions of flying, scroll of uncontrollable dance
+
 Lady Mei - noble - her
+1) 7000 gp, silver shield (high grade), obsidian steed, 1 hour private meeting with anyone, 2 scrolls of any common 9th rank spell
+
 general Casohido - Merc Leader - he
 
 

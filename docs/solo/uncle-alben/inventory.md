@@ -1,12 +1,12 @@
 ---
 title: Uncle Alben — Inventory
-updated: 2026-10-28
+updated: 2026-12-02
 tags: ["solo", "uncle-alben", "pf2e", "inventory"]
 ---
 
 # Uncle Alben — Inventory
 
-> **Source:** reconciled against `assets/foundryvttjson/fvtt-Actor-uncle-alben-9MuIf1CmSuTUk4QX-3.json` (current export, **level 13**). Prior exports: `…QX-2.json` (level 12), `…QX.json` (level 12), `unclealben11v1.json` (level 11).
+> **Source:** reconciled against `assets/foundryvttjson/fvtt-Actor-uncle-alben-9MuIf1CmSuTUk4QX-5.json` (current export, **level 16**). Prior exports: `…QX-4.json` (level 15), `…QX-3.json` (level 13), `…QX-2.json` (level 12), `…QX.json` (level 12), `unclealben11v1.json` (level 11).
 
 > ### ⚙ This game uses Automatic Bonus Progression
 >
@@ -14,33 +14,32 @@ tags: ["solo", "uncle-alben", "pf2e", "inventory"]
 >
 > This explains the export cleanly: the maul reads `potency: 0, striking: 0, property: ["flaming"]` because that is **exactly correct** under ABP. It was not a data glitch. (An earlier revision of this file flagged it as one — that note was wrong and has been removed.)
 >
-> **What Alben gets at level 13:**
+> **What Alben gets at level 16:**
 >
-> | ABP benefit | Value at 13 | Gained at | Next upgrade |
+> | ABP benefit | Value at 16 | Gained at | Next upgrade |
 > |---|---|---|---|
-> | Attack Potency | **+2** item bonus to weapon/unarmed attack rolls | L10 | +3 at L16 |
+> | Attack Potency | **+3** item bonus to weapon/unarmed attack rolls | L10, **+3 at L16 (new)** | — |
 > | Devastating Attacks | **3 weapon damage dice** | L12 | 4 dice at L18 |
 > | Defense Potency | **+2** item bonus to AC | L11 | +3 at L17 |
-> | Save Potency | **+1** item bonus to all saves | L8 | +2 at L14 |
-> | Perception Potency | **+2** item bonus to Perception | L7, +2 at **L13 (new)** | +3 at L19 |
-> | Skill Potency | +1 to one skill, +1 to a second, **+2** to one of them, **+1 to a third** | L3 / L6 / L9 / **L13 (new)** | — |
+> | Save Potency | **+2** item bonus to all saves | L8, +2 at L14 | +3 at L20 |
+> | Perception Potency | **+2** item bonus to Perception | L7, +2 at L13 | +3 at L19 |
+> | Skill Potency | recorded in Foundry as custom modifiers: Intimidation +3, Occultism +2, Performance +2, Religion +2 | L3 / L6 / L9 / L13 / L15 | — |
 >
-> At 13th the weapon side added **Weapon Specialization** (+2 damage with weapons he's expert in), so the maul is now 3d12+8 and the tankard 3d6+6.
->
-> **Skill Potency is unassigned** — see the skills table in [character.md](character.md).
+> With **Weapon Specialization** (+2 damage, 13th) and **Str +5** (new at 15th), the maul is now 3d12+9 and the tankard 3d6+7.
 
 ## Weapons & Attacks
 
 | Weapon | Attack Bonus | Damage | Notes |
 |--------|-------------|--------|-------|
-| **Greater Flaming Maul** | **+23** (expert martial +17, Str +4, **ABP Attack Potency +2**) | **3d12+8** bludgeoning (3 dice from ABP Devastating Attacks; two-handed, 1.5× Str; **+2 Weapon Specialization**) plus fire from the **greater flaming** property rune | Two-handed, shove trait; martial hammer group; magical. **No potency or striking rune — correct under ABP.** The flaming rune was **upgraded to greater flaming** since the level-12 export. Check the rune's current text for its exact fire and persistent damage, which isn't recorded in this file. |
-| **Tankard** (religious symbol) | **+23** (expert simple +17, Str +4, **ABP Attack Potency +2**) | **3d6+6** bludgeoning (club stats, one-handed; includes **+2 Weapon Specialization**) | A plain tankard, not a real weapon — no runes, no magic. Doubles as his **religious symbol**. See below. |
+| **Greater Flaming Maul** | **+28** (expert martial +20, Str +5, **ABP Attack Potency +3**) | **3d12+9** bludgeoning (3 dice from ABP Devastating Attacks; two-handed, 1.5× Str = +7; **+2 Weapon Specialization**) plus fire from the **greater flaming** property rune | Two-handed, shove trait; martial hammer group; magical. **No potency or striking rune — correct under ABP.** The flaming rune was **upgraded to greater flaming** since the level-12 export. Check the rune's current text for its exact fire and persistent damage, which isn't recorded in this file. |
+| **Tankard** (religious symbol) | **+28** (expert simple +20, Str +5, **ABP Attack Potency +3**) | **3d6+7** bludgeoning (club stats, one-handed; includes **+2 Weapon Specialization**) | A plain tankard, not a real weapon — no runes, no magic. Doubles as his **religious symbol**. See below. |
+| **Spiral Rapier** ⭑ **new** | **+28** (proficiency set to expert in Foundry, Str +5 via finesse, **ABP Attack Potency +3**) | **3d6+7** piercing (3 dice from Devastating Attacks; includes Weapon Specialization) plus **corrosive** property rune damage | Advanced Taldan sword; **disarm, finesse, parry**; uncommon; 1 Bulk, one-handed, 5 gp. **Corrosive** property rune. Trained through **Provocator Dedication**; the export sets a custom *expert* rank on it. Held in hand at the moment. **Parry** gives +1 circumstance AC while he holds it ready. See the GM Note below. |
 
-> **GM Note — ABP quietly rehabilitated the tankard.** Under standard runes, swapping the maul for the tankard cost him his potency bonus, his striking rune, *and* his weapon die — the old sheet put it at +19 for 1d6+4 against the maul's +20 for 2d12+6 plus fire, which made it a joke weapon. Under ABP, **attack potency and devastating attacks follow the character, not the weapon**: the tankard hits at the *same* +23 and rolls 3d6+6. It's now roughly half the maul's damage rather than a fifth of it, at no penalty to hit. Every "free hand" turn in [actionplans.md](plans/actionplans.md) got substantially cheaper, and combined with the new Holy Prayer Beads (below) the tankard loadout is now a real tactical option rather than a last resort.
+> **GM Note — ABP quietly rehabilitated the tankard.** Under standard runes, swapping the maul for the tankard cost him his potency bonus, his striking rune, *and* his weapon die — the old sheet put it at +19 for 1d6+4 against the maul's +20 for 2d12+6 plus fire, which made it a joke weapon. Under ABP, **attack potency and devastating attacks follow the character, not the weapon**: the tankard hits at the *same* +28 and rolls 3d6+7. It's now roughly half the maul's damage rather than a fifth of it, at no penalty to hit. Every "free hand" turn in [actionplans.md](plans/actionplans.md) got substantially cheaper, and combined with the new Holy Prayer Beads (below) the tankard loadout is now a real tactical option rather than a last resort.
 
 **Flavor (unchanged):** the maul's head is cast/carved in the shape of a squat brandy cask — complete with banding and a bunghole detail — rather than a plain hammer block. A nod to Alben's barkeep past, and it's the cask-shaped ends that ignite when the flaming rune triggers.
 
-> **GM Note — no rapier.** Alben still owns no rapier, which is Cayden Cailean's favored weapon. That leaves three separate abilities inert: **Restorative Strike's** +1 status bonus, **Third Doctrine's** favored-weapon critical specialization, and **Replenishment of War's** temp HP. See [character.md](character.md).
+> **GM Note — the rapier arrived, as a spiral rapier, and it counts as Cayden's favored weapon.** The level-13 sheet noted that Alben owned no rapier, leaving three abilities dead. The level-15 export adds a **Spiral Rapier**, the advanced weapon his **Provocator Dedication** trains, and the player confirmed it is the favored weapon. So **Replenishment of War** (8 temp HP, 16 on a crit), **Restorative Strike's** +1 status bonus and **Third Doctrine's** critical specialization all work with it. That also explains the custom *expert* rank on it in Foundry: Third Doctrine gives expert with the favored weapon. The rapier is one-handed, which is what the **Holy Prayer Beads** and the **Force Shield** need, so maul versus rapier is a real loadout decision now. See [character.md](character.md).
 
 ---
 
@@ -48,18 +47,18 @@ tags: ["solo", "uncle-alben", "pf2e", "inventory"]
 
 A plain tankard. Cayden Cailean's religious symbol is a tankard (see [spells.md](spells.md)), so Alben's is the one he drinks out of — the same cup he offers you when he says *"let's have a drink"* (see [liquor.md](rambui/liquor.md#the-ritual-lets-have-a-drink)), and the one he raises in the Big Debut signature moves (see [character.md](character.md#signature-moves--big-debut)).
 
-Mundane. No runes, no magic, no bonuses of any kind. If he hits someone with it, use **club** stats — it isn't a real weapon and doesn't pretend to be. It does, however, benefit from ABP like anything else he swings: **+23 to hit, 3d6+6**.
+Mundane. No runes, no magic, no bonuses of any kind. If he hits someone with it, use **club** stats — it isn't a real weapon and doesn't pretend to be. It does, however, benefit from ABP like anything else he swings: **+28 to hit, 3d6+7**.
 
-**What it's actually for.** The maul is **two-handed**, so wielding it leaves Alben no hand for anything else — no scroll, no potion, and no raised symbol. (He no longer owns a shield; see Armor below.) Any turn needing a free hand costs an extra Interact to regrip the maul before he can Strike again. Holding the tankard instead costs him about half his damage — but nothing at all on the attack roll — and keeps a hand open:
+**What it's actually for.** The maul is **two-handed**, so wielding it leaves Alben no hand for anything else — no scroll, no potion, and no raised symbol. (The **Force Shield** is the exception: see Armor below. It needs a hand, so it is also a one-handed-weapon item.) Any turn needing a free hand costs an extra Interact to regrip the maul before he can Strike again. Holding the tankard instead costs him about half his damage — but nothing at all on the attack roll — and keeps a hand open:
 
 | Loadout | Turn that becomes possible |
 |---|---|
 | Tankard + free hand | Activate a scroll (1) + **Restorative Strike** (2) = 3 actions, **no regrip** (see [actionplans.md](plans/actionplans.md)) |
 | Tankard + **Holy Prayer Beads** ⭑ **new** | Every divine spell he casts heals him **1d4**, or heals one target of a healing spell instead. Also unlocks the beads' once-per-day 4th-rank *Bless*, *Divine Wrath*, *Heal*, or *Cleanse Affliction*. The beads are held-in-one-hand, so this is a tankard-only loadout. |
 
-**Cost of the swap, level 13:** maul 3d12+8 plus the greater flaming rune's fire → tankard 3d6+6 (avg ≈ 16.5). Both at **+23**. Less than half his damage once the fire is counted, for a free hand or a 1d4 heal on every spell, which is a real decision now.
+**Cost of the swap, level 15:** maul 3d12+9 plus the greater flaming rune's fire → tankard 3d6+7 (avg ≈ 17.5). Both at **+28**. Less than half his damage once the fire is counted, for a free hand or a 1d4 heal on every spell, which is a real decision now.
 
-> **GM Note.** It's a religious symbol, which is a mundane item and needs no ruling. It is **not** a holy weapon and gets **no** favored-weapon benefits — Cayden's favored weapon is a rapier, so **Restorative Strike's +1 status bonus** and Third Doctrine's favored-weapon critical specialization do not apply here.
+> **GM Note.** It's a religious symbol, which is a mundane item and needs no ruling. It is **not** a holy weapon and gets **no** favored-weapon benefits — Cayden's favored weapon is a rapier, so **Restorative Strike's +1 status bonus** and Third Doctrine's favored-weapon critical specialization do not apply here (they do apply to the spiral rapier; see the GM Note above).
 
 ---
 
@@ -69,7 +68,13 @@ Mundane. No runes, no magic, no bonuses of any kind. If he hits someone with it,
 |------|----------|-------|
 | **Full Plate** | **+6 item AC** (the armour's own bonus only) | Heavy armor, plate group; Str requirement 4, Dex cap +0, Check Penalty −3, Speed Penalty −10 ft; worn and invested. His **+2 to AC comes from ABP Defense Potency**, not from the armour. **New property rune: Size Changing** (a property slot; ABP Defense Potency +2 allows two). |
 
-> **GM Note — the Wooden Shield is gone.** It was on the level-12 sheet and isn't in the level-13 export. Nothing in the folder records why (sold, lost, or just dropped). **Shield Block** (a General feat granted by First Doctrine) is now inert without a shield, and the **Dancing Shield** spell is the closest replacement. See [actionplans.md](plans/actionplans.md).
+### Shield — Force Shield ⭑ **new**
+
+| Item | Level | Price | Hardness / HP | Notes |
+|------|-------|-------|---------------|-------|
+| **Force Shield** | 9 | 650 gp | **Hardness 8**, **32 HP** | Held in one hand (0.1 Bulk); force, magical. A shield made of force. Brings **Shield Block** (First Doctrine) back into play: raise it, block, and reduce physical damage by 8. |
+
+> **GM Note — Shield Block is live again.** The Wooden Shield disappeared at 13th and left Shield Block inert. The Force Shield fixes that, with Hardness 8 against the Wooden Shield's 3. The cost is a hand: Alben cannot raise it while swinging the two-handed maul, so it pairs with the **spiral rapier** or the tankard. That makes the rapier-and-shield grip the only one that has Shield Block, Replenishment of War (if the rapier counts) and the Holy Prayer Beads' trade-off all in play at once, minus the beads, which also need a hand.
 
 > **GM Note — the plate's runes are dead weight under ABP.** The export still records `potency: 1, resilient: 1` on the Full Plate, left over from before ABP was adopted. Under ABP **both are suppressed and contribute nothing** — his AC bonus comes from **Defense Potency +2** (L11) and his save bonus from **Save Potency +1** (L8). Note that ABP is currently *better* than the runes on both counts, so nothing is being lost; the entries are just stale. Two loose ends for the table:
 > - **Clean them off the Foundry item** so the sheet stops implying a bonus it isn't granting. The maul was already cleaned this way; the plate was missed.
@@ -84,13 +89,14 @@ Mundane. No runes, no magic, no bonuses of any kind. If he hits someone with it,
 | Item | Level | Price | Notes |
 |------|-------|-------|-------|
 | **Collar of Empathy** | 9 | 600 gp | Worn/**invested**, companion + invested + primal traits. Paired with a matching bracelet (worn by the companion's owner) — when both are worn and invested, wearer and companion can always sense each other's emotional states and basic physical wants/needs. Activate (1 action, concentrate): perceive through the companion's senses instead of your own (sustainable); you're unaware of your own surroundings while active. |
-| **Holy Prayer Beads (Greater)** ⭑ **new** | 11 | 1,400 gp | Held in one hand; divine, healing, vitality. Attunes to Cayden Cailean the first time he casts a divine spell while holding them, reshaping to carry the tankard iconography. **Whenever he casts a divine spell from his own slots while holding the beads, he recovers 1d4 HP** — and if the spell was a healing spell he can hand that 1d4 to one of its targets instead. **Activate (Cast a Spell):** 4th-rank *Bless*, *Divine Wrath*, *Heal*, or *Cleanse Affliction*, **each once per day**. |
+| **Holy Prayer Beads (Greater)** | 11 | 1,400 gp | Held in one hand; divine, healing, vitality. Attunes to Cayden Cailean the first time he casts a divine spell while holding them, reshaping to carry the tankard iconography. **Whenever he casts a divine spell from his own slots while holding the beads, he recovers 1d4 HP** — and if the spell was a healing spell he can hand that 1d4 to one of its targets instead. **Activate (Cast a Spell):** 4th-rank *Bless*, *Divine Wrath*, *Heal*, or *Cleanse Affliction*, **each once per day**. |
 | **Aeon Stone (Pearly White Spindle)** ⭑ **new** | 3 | 60 gp | Worn/**invested**; uncommon, magical. Restores **1 HP per minute**, continuously, out of combat — effectively free between-encounter healing. Resonant power (if slotted into a wayfinder): **resistance 1 to void damage**. |
 | **Quick Runner's Shirt** ⭑ **new** | 5 | 150 gp | Worn/**invested**; uncommon, magical. **Activate (2 actions, envision), once per hour:** Stride twice with a **+10-foot item bonus** to Speed during those Strides. Reusable — his standing "get out of here" button (see [escapeplan.md](plans/escapeplan.md)). In Full Plate his Speed is 20 ft (25 base, −10 armor penalty reduced to −5 because he meets the Str +4 requirement), so each Stride is 30 ft: **60 ft total for 2 actions**, against 40 ft for two ordinary Strides. |
 | **Decanter of Endless Water** ⭑ **new** | 7 | 320 gp | Worn (0.1 Bulk). Not invested. Command-word activations: pulling the stopper out makes fresh water, rotating it as you pull makes salt water; "stream", "fountain", and "geyser" change how it pours. Pours until plugged. Useful behind a bar, and for putting out fires. |
+| **Charm of Fire Resistance (Major)** ⭑ **new** | 14 | 4,400 gp | Worn/**invested**; magical. Grants **resistance 15 to fire** (each charm is crafted against one energy type; this one is keyed to fire). |
 | **Flask of Fellowship** | 2 | 25 gp | Activate: Make an Impression. Pours a drink perfectly suited to the target's tastes as part of the action; grants a +1 item bonus to the Diplomacy check. Purely social — doesn't intoxicate or quench serious thirst. GM may disallow if contextually inappropriate. |
 
-**Invested items:** 6 of 10 — Full Plate, Collar of Empathy, Aeon Stone, Quick Runner's Shirt, **Retrieval Belt (Greater)**, **Sleeves of Storage (Greater)**. The Holy Prayer Beads are *held*, not invested, so they cost him a hand rather than an investiture slot.
+**Invested items:** 7 of 10 — Full Plate, Collar of Empathy, Aeon Stone, Quick Runner's Shirt, **Retrieval Belt (Greater)**, **Sleeves of Storage (Greater)**, **Charm of Fire Resistance (Major)**. The Holy Prayer Beads are *held*, not invested, so they cost him a hand rather than an investiture slot.
 
 > **GM Note — the beads and the two-handed maul.** The Holy Prayer Beads are **held in one hand**, which collides head-on with the hand-economy problem documented under The Tankard below. Holding beads + maul is impossible; holding beads + tankard works and turns every divine spell he casts into a free 1d4. This makes the **tankard loadout meaningfully better than it was** — a utility turn now heals him passively — and it is the strongest argument yet for the tankard as his default grip outside of pure damage rounds. Worth revisiting [actionplans.md](plans/actionplans.md) with the player.
 
@@ -137,7 +143,7 @@ All four quantities are **unchanged from the prior export** — nothing was drun
 
 ### Scrolls, Wands, and Potions (stored in Spacious Pouch #2 unless noted)
 
-Items marked ⭑ **new** appeared between the level-12 and level-13 exports. Two lines are **gone**: the **Potion of Quickness** and the **Scroll of Lock (Rank 1)**, presumably used. Every other line has the same quantity as before.
+Items marked ⭑ **new** appeared between the level-12 and level-13 exports (the **Elixir of Life (Greater)** is new at level 15; the **Scroll of Banishment (Rank 5)** is gone at level 15, presumably used). Two lines are **gone**: the **Potion of Quickness** and the **Scroll of Lock (Rank 1)**, presumably used. Every other line has the same quantity as before.
 
 | Item | Level | Price | Quantity |
 |------|-------|-------|----------|
@@ -174,8 +180,8 @@ Items marked ⭑ **new** appeared between the level-12 and level-13 exports. Two
 | Scroll of Discern Lies (Rank 4) | 7 | 70 gp | 1 |
 | Scroll of Ghostly Tragedy (Rank 4) | 7 | 70 gp | 1 |
 | Scroll of Implement of Destruction (Rank 4) | 7 | 70 gp | 1 |
+| Scroll of Silence (Rank 4) ⭑ **new at 16** | 7 | 70 gp | 2 |
 | Scroll of Planar Tether (Rank 4) ⭑ **new** | 7 | 70 gp | 1 |
-| Scroll of Banishment (Rank 5) ⭑ **new** | 9 | 150 gp | 1 |
 | Scroll of Rewinding Step (Rank 5) ⭑ **new** | 9 | 150 gp | 1 |
 | Scroll of Speak with Stones (Rank 5) ⭑ **new** | 9 | 150 gp | 1 |
 | Scroll of Spiritual Transport (Rank 5) | 9 | 150 gp | 1 (**in the Retrieval Belt**, not pouch #2) |
@@ -190,6 +196,7 @@ Items marked ⭑ **new** appeared between the level-12 and level-13 exports. Two
 | Potion of Disguise (Lesser) | 5 | 30 gp | 1 |
 | Potion of Disguise (Moderate) ⭑ **new** | 8 | 100 gp | 1 |
 | Healing Potion (Moderate) | 6 | 50 gp | 1 (carried loose, not in a pouch) |
+| **Elixir of Life (Greater)** ⭑ **new** | 13 | 600 gp | 1 (worn / on hand). Alchemical elixir: **heals 7d6+18** (avg 42.5) and has the usual elixir-of-life bonus against disease and poison. One action, no slot. A much bigger drink than the Healing Potion (Moderate). |
 
 **Note:** The Spacious Pouches double as the storage system behind the Cabinet's hundred-keg stock — kegs are purchased from real regional suppliers and delivered by magical courier, not conjured. See [liquor.md](rambui/liquor.md#stocking-the-cabinet-without-a-hundred-kegs).
 
@@ -197,14 +204,18 @@ Items marked ⭑ **new** appeared between the level-12 and level-13 exports. Two
 
 ## Currency
 
-| Denomination | Quantity | Prior export (L12, `…QX-2`) | First L12 export |
+| Denomination | Quantity (L16) | Prior exports (L13 / L12 `…QX-2`) | First L12 export |
 |---------------|----------|--------------------|-----------------|
 | Platinum Pieces | 0 | 0 | 0 |
-| **Gold Pieces** | **3,706** | 746 | 1,986 |
+| **Gold Pieces** | **3,257** | 63 (L15) / 3,706 (L13) | 1,986 |
 | Silver Pieces | 218 | 218 | 0 |
-| Copper Pieces | 329 | 329 | 0 |
+| Copper Pieces | 330 | 329 | 0 |
 
-**Total on hand: ≈ 3,731 gp.**
+**Total on hand: ≈ 3,279 gp** (3,257 gp, 218 sp, 330 cp).
+
+> **GM Note — gold recovered (level 15 → 16).** Gold rose **3,194 gp** (63 → 3,257) and the only recorded purchase is two **Scrolls of Silence (Rank 4)** (140 gp at list), so income is roughly **3,330 gp** if the scrolls were bought. Copper rose by 1. Nothing in the folder records the source. With this much gold he can restart [purchase.md](purchase.md).
+
+> **GM Note — the gold is nearly gone (level 13 → 15).** Gold fell **3,643 gp** (3,706 → 63). At list price the new gear costs **5,655 gp**: Charm of Fire Resistance (Major) 4,400, Force Shield 650, Elixir of Life (Greater) 600, Spiral Rapier 5. That means roughly **2,000 gp of income** since the level-13 export, if everything was bought at list, and nothing in this folder records where it came from. The Provocator Dedication's access requirement (the eberarks in the Irorium) hints at an arena source. Silver and copper did not move.
 
 > **GM Note — another large gold increase (level 12 → 13).** Gold rose by **2,960 gp** (746 → 3,706) *and* he acquired **2,200 gp** of new gear at list: Retrieval Belt 600, Sleeves of Storage 600, Decanter of Endless Water 320, Wand of Haste 360, Wand of Invisibility 160, Wand of Tailwind 160. That implies roughly **5,160 gp of income** since the last export, if every purchase was at list. Nothing in this folder records the source. The Greater Flaming and Size Changing runes are also unaccounted for, since nothing records buying them, so the real total may be higher.
 
@@ -215,6 +226,39 @@ Items marked ⭑ **new** appeared between the level-12 and level-13 exports. Two
 ---
 
 ## GM Note — Changes from prior export
+
+### `…QX-5.json` (level 16) vs. `…QX-4.json` (level 15)
+
+**Acquired:** Scroll of Silence (Rank 4) ×2 (7th-level item, 70 gp each), in pouch #2.
+
+**Changed:** gold 63 → 3,257; copper 329 → 330.
+
+**Active effect:** *Spell Effect: Bless* (from Eternal Blessing) appears alongside *Tailwind*.
+
+**Unchanged:** every other item and quantity, including the Spiral Rapier, Force Shield, Charm of Fire Resistance, Elixir of Life (Greater), the maul, the Full Plate and all four alcohol lines.
+
+---
+
+### `…QX-4.json` (level 15) vs. `…QX-3.json` (level 13)
+
+**Acquired (4 items, 5,655 gp at list):**
+
+| Item | Level | Price | Stored |
+|------|-------|-------|--------|
+| Charm of Fire Resistance (Major) | 14 | 4,400 gp | worn, invested |
+| Force Shield | 9 | 650 gp | held |
+| Elixir of Life (Greater) | 13 | 600 gp | worn / on hand |
+| Spiral Rapier | 0 | 5 gp | held |
+
+**Gone:** Scroll of Banishment (Rank 5) (presumably used).
+
+**Changed:** gold 3,706 → 63 (silver and copper unchanged).
+
+**Unchanged:** both Type I pouches, the Type III pouch (still empty), Sleeves of Storage, Retrieval Belt, Decanter, Collar of Empathy, Flask of Fellowship, Holy Prayer Beads, Aeon Stone, Quick Runner's Shirt, Healer's Toolkit, the maul (Greater Flaming), the Full Plate (Size Changing), and all four alcohol lines. Every other scroll, wand and potion has the same quantity.
+
+**Active effect on the sheet:** *Spell Effect: Tailwind (8 hours)* (+10 ft status bonus to Speed).
+
+---
 
 ### `…QX-3.json` (level 13) vs. `…QX-2.json` (level 12)
 
@@ -251,6 +295,7 @@ Only the inventory changed. Level, HP, ability scores, skill ranks, save and arm
 |------|-------|-------|--------|
 | Wand of Dispel Magic (Rank 2) | 5 | 160 gp | Pouch #2 |
 | Wand of Marvelous Mount (Rank 2) | 5 | 160 gp | Pouch #2 |
+| Scroll of Silence (Rank 4) ⭑ **new at 16** | 7 | 70 gp | 2 |
 | Scroll of Planar Tether (Rank 4) | 7 | 70 gp | Pouch #2 |
 | Scroll of Banishment (Rank 5) | 9 | 150 gp | Pouch #2 |
 | Scroll of Rewinding Step (Rank 5) | 9 | 150 gp | Pouch #2 |

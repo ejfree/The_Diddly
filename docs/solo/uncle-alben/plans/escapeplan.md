@@ -1,6 +1,6 @@
 ---
 title: Uncle Alben — Escape Plan
-updated: 2026-10-28
+updated: 2026-12-02
 tags: ["solo", "uncle-alben", "pf2e", "action-plans", "escape-plan"]
 ---
 
@@ -14,6 +14,14 @@ tags: ["solo", "uncle-alben", "pf2e", "action-plans", "escape-plan"]
 > - **New wands in pouch #2:** Haste (Rank 3), **Invisibility (Rank 2)**, and **Tailwind (Rank 2)**, all in [inventory.md](../inventory.md). The Wand of Invisibility covers Phase 3 without the potion.
 > - **Fly and Unfettered Movement are no longer prepared**, and Spiritual Transport is now a **prepared 7th-rank spell** as well as a scroll (the scroll is kept in the **Retrieval Belt**). See [spells.md](../spells.md).
 > - **Shield Block is inert**, since the Wooden Shield is gone.
+>
+> **Updated for level 15.** Four things changed since the level-13 kit:
+> - **Spiritual Transport is no longer a prepared spell** and is off the known list. The **Scroll of Spiritual Transport (Rank 5)** in the Retrieval Belt is now the only copy; wherever this plan says "prepared 7th-rank Spiritual Transport", read "the scroll".
+> - **Shield Block is live again** with the **Force Shield** (Hardness 8), but it needs a free hand (see [inventory.md](../inventory.md)).
+> - **Speed** is 30 ft (**25 in plate**) from **Fleet**, so the Quick Runner's Shirt's two Strides are **35 ft each (70 ft total)**; the active *Tailwind* effect (+10 ft status bonus) adds on top. Numbers below that assume 20 ft Speed are low by 5.
+> - **Breath of Life** is prepared (5th rank) and **Divine Armageddon** (8th) is available as a parting shot.
+>
+> **Updated for level 16.** Two **Scrolls of Silence (Rank 4)** joined the kit (quiet exits, or cutting a caster off), **Alarm** is now prepared, and **Cartwheel Dodge** gives a free 10-ft Step after a successful Reflex save, which doubles as a small disengage.
 
 ---
 
